@@ -17,10 +17,10 @@ const link = "text-blue-600 underline"
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen flex items-center bg-white">
+    <div className="min-h-screen flex items-center bg-background">
       <div className="max-w-4xl w-full mx-auto px-6 py-6">
         <header className="mb-6">
-          <h1 className={`${interTight.className} text-[26px] leading-none tracking-[-0.02em] text-black`}>
+          <h1 className={`${interTight.className} text-[26px] leading-none tracking-[0.01em] text-foreground`}>
             Gurnoor Singh Narula
           </h1>
         </header>
@@ -42,7 +42,7 @@ export default function HomePage() {
             </p>
             <p className="mt-2">I&apos;m also:</p>
             <p className="ml-4">
-              (-) Building <a href="https://euclidrisk.com" className={link}>Euclid Labs</a> with{" "}
+              (-) Building <a href="https://euclidrisk.com" className={link}>Euclid Risk</a> with{" "}
               <a href="https://linkedin.com/in/kiyan-mohebbizadeh" className={link}>Kiyan</a>.
             </p>
             <p className="ml-4">
@@ -64,7 +64,7 @@ export default function HomePage() {
                 I write about conceptual frameworks in venture investing and technology, niche areas of frontier research I
                 find exciting, and interesting conversations I have with folks in the space.
               </p>
-              <div className="mt-3 max-w-xl writing-scroll max-h-36 overflow-y-scroll rounded border border-[#E3E5E8] bg-white px-3 py-2">
+              <div className="mt-3 max-w-xl writing-scroll max-h-36 overflow-y-scroll rounded border border-[#E4DDCF] bg-background px-3 py-2">
                 <ul className="space-y-1">
                   {writings.map((piece) => (
                     <li key={piece.href}>
